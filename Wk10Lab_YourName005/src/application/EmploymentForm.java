@@ -1,5 +1,7 @@
 package application;
 
+import java.sql.Date;
+
 public class EmploymentForm {
 
 /*
@@ -7,26 +9,75 @@ public class EmploymentForm {
  * in the qs. 	
  */
 
- 
-    private String username;
-    private String lastName;
-    private String firstName;
-    private String password;
-// getter , setter
-    public String getUsername() {return username;}
-    public String getLastName() {return lastName; }
-    public String getFirstName() { return firstName; }
-    public String getPassword() {return  password; }
+    private String fullName;
+    private String address;
+    private String number;
+    private String email;
+    private String education;
+    private String gender;
+    private Date date;
+    private String position;
+    private double salary;
     
-    public void setUsername(String username) 
-    { this.username = username;}
+    
+	public String getFullName() {
+		return fullName;
+	}
+	public void setFullName(String fullName) {
+		this.fullName = fullName;
+	}
+	public String getAddress() {
+		return address;
+	}
+	public void setAddress(String address) {
+		this.address = address;
+	}
+	public String getNumber() {
+	    return number;
+	}
 
-    public void setLastName(String lastName) 
-    { this.lastName = lastName;}
+	public void setNumber(String number) {
+	    this.number = number;
+	}
+	public String getEmail() {
+		return email;
+	}
+	public void setEmail(String email) {
+		this.email = email;
+	}
+	public String getEducation() {
+		return education;
+	}
+	public void setEducation(String education) {
+		this.education = education;
+	}
+	public String getGender() {
+		return gender;
+	}
+	public void setGender(String gender) {
+		this.gender = gender;
+	}
+	public Date getDate() {
+		return date;
+	}
+	public void setDate(Date date) {
+		this.date = date;
+	}
+	public String getPosition() {
+		return position;
+	}
+	public void setPosition(String position) {
+		this.position = position;
+	}
+	public double getSalary() {
+		return salary;
+	}
+	public void setSalary(double salary) {
+		this.salary = salary;
+	}
 
-    public void setFirstName(String firstName) 
-    { this.firstName = firstName;}
+	
+	
+// getter , setter
 
-    public void setPassword(String password) 
-    { this.password = password; }
 }
